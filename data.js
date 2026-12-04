@@ -120,7 +120,8 @@ const PROJECTS = [
             'Ensure responsiveness of the website across desktop, tablet, and phone'
         ],
         links: [
-            {label: 'View on Figma', url: 'https://www.figma.com/design/RtBISdVon8YyBOek7Gbf59/MR.-COFFEE--Revised-_Khansa-Areta-Gianika?node-id=0-1&t=MwVpHXxMCdmmReUW-1'}
+            {label: 'View on Figma', url: 'https://www.figma.com/design/RtBISdVon8YyBOek7Gbf59/MR.-COFFEE--Revised-_Khansa-Areta-Gianika?node-id=0-1&t=MwVpHXxMCdmmReUW-1'},
+            {label: 'View on Github', url: 'https://github.com/KhGiii/MR.COFFEE'}
         ]
     },
     {
