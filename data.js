@@ -3,7 +3,7 @@ const CONTACT = {
     email: 'khansa.gianika@binus.ac.id',
     linkedin: 'https://www.linkedin.com/in/khansa-areta-gianika-b39661326/',
     github: 'https://github.com/KhGiii',
-    resume: 'https://drive.google.com/file/d/1XxerPG3EIeGUCqz_Vjv7WR54WE3AUhJG/view?usp=sharing'
+    resume: 'https://drive.google.com/file/d/15rcejWJtaLbfWsOj8HYs0L9BRExNbUKv/view?usp=sharing'
 };
 
 // info project
