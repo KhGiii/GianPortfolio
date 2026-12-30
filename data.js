@@ -148,7 +148,7 @@ const PROJECTS = [
             'Support better planning through a clear session scheduling flow'
         ],
         links: [
-            {label: 'View on Figma', url: 'https://www.figma.com/design/41UyUb5P2nwLdH3aavQWKV/LockedIn---SofEng-Kelompok-2--Personal-Copy-?node-id=0-1&t=he2vHzQecvJaVmhl-1'}
+            {label: 'View on Figma', url: 'https://www.figma.com/design/41UyUb5P2nwLdH3aavQWKV/LockedIn---SofEng-Kelompok-2--Personal-Copy-?node-id=0-1&t=he2vHzQecvJaVmhl-1'},
             {label: 'View on Github', url: 'https://github.com/wrzzb/Lockedln-'}
         ]
     },
